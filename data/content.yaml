@@ -23,7 +23,7 @@ Experience:
   - Employer: 北京新满泰科技
     Place: chaoyang, BJ
     Positions:
-      - Title: 代码审计/AI代码rubric标注工程师
+      - Title: 全栈工程师/AI agent开发
         Date: 2026.3 - 今
         Details:
           -  负责 hc-review和hc-content-pipeline内容审核和生成智能体的全栈架构与研发，基于 FastAPI、LangGraph、n8n、PostgreSQL/pgvector、Go 和 Vue 3，建设 AI 内容审核与内容生产 Agent。覆盖异步任务编排、RAG 检索、规则版本化、人工复核、真实地点发现、候选帖子生成、Docker 部署及生产故障诊断，强调 AI 与业务权限隔离、可恢复执行和 fail-closed 安全设计。           
